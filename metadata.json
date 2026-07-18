@@ -1,0 +1,6 @@
+{
+  "name": "PrimeDevHub",
+  "description": "Premium NY-based online developer conference, featuring interactive live streams, ticket registration, and speaker proposals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
